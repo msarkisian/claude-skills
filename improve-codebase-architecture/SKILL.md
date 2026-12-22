@@ -34,7 +34,7 @@ This skill is _informed_ by the project's domain model where one is written down
 
 If the project has a domain glossary (e.g. a `CONTEXT.md`) or architecture decision records (e.g. in `docs/adr/`), read the ones covering the area you're touching first. If it has neither, skip straight to walking the code.
 
-Then use the Agent tool with `subagent_type=Explore` to walk the codebase. Don't follow rigid heuristics — explore organically and note where you experience friction:
+Then walk the codebase. Read it directly when the scope is a few modules; when it spans several large, independent areas, hand those to Explore subagents and work from their reports. Don't follow rigid heuristics — explore organically and note where you experience friction:
 
 - Where does understanding one concept require bouncing between many small modules?
 - Where are modules **shallow** — interface nearly as complex as the implementation?
